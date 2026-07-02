@@ -1,0 +1,8 @@
+//comando para criar tabela 
+CREATE TABLEE pessoal();
+
+//comando para ler TODOS os dados da tabela
+SELECT * FROM pessoal
+
+//comando para gravar dados
+INSERT INTO pessoal (id, nome, idade, cpf ) VALUES (Karol, 14, 7281082)
